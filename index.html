@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Steelers Roster by Week</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">PIT</div>
+        <div class="title">Steelers Roster — Week Viewer</div>
+      </div>
+      <div class="controls">
+        <label for="weekSelect">Select week</label>
+        <select id="weekSelect" aria-label="Select week"></select>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="roster">
+        <div class="sections">
+          <div class="section" id="offense">
+            <h2>Offense</h2>
+            <div class="grid" data-section="Offense"></div>
+          </div>
+          <div class="section" id="defense">
+            <h2>Defense</h2>
+            <div class="grid" data-section="Defense"></div>
+          </div>
+          <div class="section" id="special">
+            <h2>Special Teams</h2>
+            <div class="grid" data-section="Special Teams"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">Built with plain HTML/CSS/JS · Data: <code>roster_info.csv</code></footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

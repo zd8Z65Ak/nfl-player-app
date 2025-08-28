@@ -1,0 +1,25 @@
+SELECT player_name,position,CAST(jersey_number AS INTEGER) as jersey_number,week,headshot_url, 
+    case
+        when position = 'QB' then 'Offense'
+        when position = 'RB' then 'Offense'
+        when position = 'WR' then 'Offense'
+        when position = 'TE' then 'Offense'
+        when position = 'K' then 'Special Teams'
+        when position = 'P' then 'Special Teams'
+        when position = 'LS' then 'Special Teams'
+        when position = 'C' then 'Offense'
+        when position = 'G' then 'Offense'
+        when position = 'T' then 'Offense'
+        when position = 'OL' then 'Offense'
+        when position = 'DL' then 'Defense'
+        when position = 'DE' then 'Defense'
+        when position = 'DT' then 'Defense'
+        when position = 'NT' then 'Defense'
+        when position = 'LB' then 'Defense'
+        when position = 'CB' then 'Defense'
+        when position = 'S' then 'Defense'
+        when position = 'DB' then 'Defense'
+        when position = 'FB' then 'Offense'
+        else 'Unknown'
+    end as full_position
+    FROM PIT_roster
